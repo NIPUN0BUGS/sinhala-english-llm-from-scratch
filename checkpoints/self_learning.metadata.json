@@ -1,7 +1,7 @@
 {
   "format": "safetensors",
   "model_type": "CausalTransformerLanguageModel",
-  "vocab_size": 437,
+  "vocab_size": 438,
   "vocabulary": [
     "\n",
     " ",
@@ -439,7 +439,8 @@
     "速",
     "鐵",
     "铁",
-    "高"
+    "高",
+    "ʻ"
   ],
   "unknown_token": "�",
   "embedding_dim": 64,
@@ -447,15 +448,15 @@
   "layers": 2,
   "dropout": 0.1,
   "context_length": 64,
-  "best_validation_loss": 2.090699117367877,
+  "best_validation_loss": 2.024123367138388,
   "best_epoch": 3,
   "training": {
     "seed": 42,
-    "steps": 62661,
+    "steps": 65772,
     "epochs_requested": 3,
     "corpus": "/home/runner/work/sinhala-english-llm-from-scratch/sinhala-english-llm-from-scratch/data/raw/self_learning_corpus.txt",
-    "train_tokens": 167157,
-    "validation_tokens": 18574,
+    "train_tokens": 175455,
+    "validation_tokens": 19496,
     "optimizer": "AdamW",
     "scheduler": "ReduceLROnPlateau",
     "gradient_clip_norm": 1.0,
