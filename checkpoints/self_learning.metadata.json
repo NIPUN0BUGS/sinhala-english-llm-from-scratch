@@ -1,7 +1,7 @@
 {
   "format": "safetensors",
   "model_type": "CausalTransformerLanguageModel",
-  "vocab_size": 558,
+  "vocab_size": 560,
   "vocabulary": [
     "\n",
     " ",
@@ -560,7 +560,9 @@
     "Е",
     "ב",
     "ג",
-    "ע"
+    "ע",
+    "ύ",
+    "ک"
   ],
   "unknown_token": "�",
   "embedding_dim": 64,
@@ -568,15 +570,15 @@
   "layers": 2,
   "dropout": 0.1,
   "context_length": 64,
-  "best_validation_loss": 2.1151408091689357,
-  "best_epoch": 2,
+  "best_validation_loss": 2.062726862751926,
+  "best_epoch": 3,
   "training": {
     "seed": 42,
-    "steps": 63390,
+    "steps": 98274,
     "epochs_requested": 3,
     "corpus": "/home/runner/work/sinhala-english-llm-from-scratch/sinhala-english-llm-from-scratch/data/raw/self_learning_corpus.txt",
-    "train_tokens": 253621,
-    "validation_tokens": 28181,
+    "train_tokens": 262122,
+    "validation_tokens": 29125,
     "optimizer": "AdamW",
     "scheduler": "ReduceLROnPlateau",
     "gradient_clip_norm": 1.0,
