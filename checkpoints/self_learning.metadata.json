@@ -1,7 +1,7 @@
 {
   "format": "safetensors",
   "model_type": "CausalTransformerLanguageModel",
-  "vocab_size": 562,
+  "vocab_size": 564,
   "vocabulary": [
     "\n",
     " ",
@@ -564,7 +564,9 @@
     "ύ",
     "ک",
     "仁",
-    "明"
+    "明",
+    "東",
+    "都"
   ],
   "unknown_token": "�",
   "embedding_dim": 64,
@@ -572,15 +574,15 @@
   "layers": 2,
   "dropout": 0.1,
   "context_length": 64,
-  "best_validation_loss": 2.0893746558260173,
+  "best_validation_loss": 2.038624273592781,
   "best_epoch": 2,
   "training": {
     "seed": 42,
-    "steps": 67760,
+    "steps": 70066,
     "epochs_requested": 3,
     "corpus": "/home/runner/work/sinhala-english-llm-from-scratch/sinhala-english-llm-from-scratch/data/raw/self_learning_corpus.txt",
-    "train_tokens": 271100,
-    "validation_tokens": 30123,
+    "train_tokens": 280322,
+    "validation_tokens": 31147,
     "optimizer": "AdamW",
     "scheduler": "ReduceLROnPlateau",
     "gradient_clip_norm": 1.0,
