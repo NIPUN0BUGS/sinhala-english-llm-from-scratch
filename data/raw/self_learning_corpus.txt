@@ -2442,3 +2442,67 @@ Duncan McFarlan (died September 7, 1816) was a United States Democratic-Republic
 
 [en] Danny Spooner
 Danny Spooner (16 December 1936 – 3 March 2017) was an Australian traditional folk singer and social historian. Born in England, he left school at the age of 13 and worked as a salvage tug and trawler skipper before moving to Australia in 1962. He rapidly became involved in the Melbourne folk revival centred on Frank Traynor's folk club, and was a major figure in the Australian folk scene thereafter.
+
+
+[si] පිහිටීම
+භූගෝල විද්‍යාවේදී, පෘථිවි පෘෂ්ඨයේ හෝ වෙනත් ස්ථානයක කලාපයක් (ලක්ෂ්‍යය, රේඛාවක් හෝ ප්‍රදේශයක්) දැක්වීමට ස්ථානය හෝ පිහිටීම භාවිතා වේ. පිහිටීම යන පදයෙන් සාමාන්‍යයෙන් ගම්‍ය වන්නේ ස්ථානයට වඩා ඉහළ නිශ්චිතභාවයක් වන අතර, දෙවැන්න බොහෝ විට අපැහැදිලි මායිමක් සහිත වස්තුවක් පෙන්නුම් කරයි, ජ්‍යාමිතියට වඩා ස්ථාන අනන්‍යතාවය සහ ස්ථානය පිළිබඳ හැඟීම පිළිබඳ මානව හෝ සමාජීය ගුණාංග මත රඳා පවතී.
+
+
+[si] භෞතික ක්‍රම, අංශු ශක්තිය ආශ්‍රිත ක්‍රම
+Cloth – modeling- භෞතික ක්‍රම, අංශු ශක්තිය ආශ්‍රිත ක්‍රම භෞතික ක්‍රම Cloth – modeling එනම් පරිඝණක ‍ක්‍රමලේකයක් මගින් රෙදි පිලි වර්ග නිරෑපණය කිරිමේ විවිධ ක්‍රම අතුරින් භෞතික ක්‍රම විධි එකකි. මෙහිදි රෙද්දෙහි අංශුන් එකිනෙනක ජාලයකයක් ලෙස දුනු වලින් සම්බන්ධ වි ඇති ලෙස සැලකේ. තවත් ක්‍රමයක් වන ජ්‍යාමිතික ක්‍රම (Geometric Mthods)මගින් වියන ලද රෙද්දෙහි ඇදෙන සුළු ගතිය ඇති නොකරයි. මෙම භෞත.ික ක්‍රම. රෙද්දෙහි ඇදෙන සුළු ගතිය (ආතතිය) තද ගතිය සහ බරට බලපෑමක් ඇති කරයි. E(අංශුවij) = KsRsij + KbEb,ij + KgEg,ij පද ප්‍රත්‍යස්ථතාවය නිරෑපණය කරයි. ( නියමයෙන්) පද නැවුම නිරෑපණය කරයි පද ගුරැත්වජ බලය නිරැපණිය කරයි. (ගුරැත්වාකර්ෂණය නිසා ඇත්වන ත්වරණය accelaration due to gravity බලන්න) අප දැන් යාන්ත්‍රක සමතුලිතතාවය (mechanical equalibrium) යෙහ මුලික මුලධර්මය ඉහත සදහන් සමිකරණයට යොදමු. මේ අනුව සෑම වස්තුවක්ම අවම ශක්ති මට්ටමක සමතුලිත විමට බලන බැවින්, ඉහත සමිකරණය අවකලනය කිරිමෙන් එම අදාල අවම ශක්ති මට්මේ ශක්තිය සොයා ගත හැක. අංශු ශක්තිය ආශ්‍රිත ක්‍රම මෙම ක්‍රමය වඩාත් සංකිර්ණ ක්‍රමයකි. මෙම අංශුමය ක්‍රමය, භෞතික ක්‍රමය එක් පියවරක් ඉදිරියට ගෙන යාමකි. මෙහිදි සලකනු ලබන්නේ අංශු ජාලයක් එකිනෙක සමග ඍජුවම අන්තර් ක්‍රියා කරයි. එනම්, අංශ්‍ර අතර දුනු වෙනුවට අංශු අතර ශක්ති හුවමාරැව යොදා ගෙන රෙද්දෙහි හැඩය නිහ්චය කර ගනි. මේ සදහා පහත...
+
+
+[si] පරිගණක වෛරස - මෘදුකාංග දියුණු කිරීමේ භූමිකාව
+මෘදුකාංගයක්, සාමාන්‍යයෙන් පද්ධති සම්පත් අනවසර ලෙස භාවිත කිරීම වළකන ආරක්ෂණ උපක්‍රමවලින් යුක්ත නිසා, බොහෝමයක් වෛරස පැතිරීම සඳහා, පද්ධතියේ හෝ මෘදුකාංගවල ඇති ක්‍රමලේඛයන්හී දෝෂ ප්‍රයෝජනයට ගත යුතුය. ක්‍රමලේඛ දෝෂ විශාල සංඛ්‍යාවක් නිපදවන මෘදුකාංග දියුණු කිරීමේ ක්‍රියාවලි‍ සාමාන්‍යයෙන් වෛරස තර්ජනයන්ට බඳුන් වීමේ වැඩි අවදානමක් දක්වයි.
+
+
+[si] නියුව් නිකරි, සුරිනාමය
+නියුව් නිකරි යනු සුරිනාම් හි තුන්වන විශාලතම නගරය වන අතර එහි ජනගහනය 12,818 ලෙස ගණන් බලා ඇත. එය නිකරි දිස්ත්‍රික්කයේ අගනුවර වන අතර නැගෙනහිර-බටහිර සබැඳියේ අවසාන ස්ථානයයි. නියුව් නිකරි පිහිටා ඇත්තේ අත්ලාන්තික් වෙරළ තීරයේ නිකරි ගංගාවේ මුඛයේ, කොරන්ටිජ්න් ගංගාවේ (කුරන්ටයින්) සහ ගයනාවේ කොරිවර්ටන් (ස්ප්‍රින්ග්ලන්ඩ්ස්) නගරයට ප්‍රතිවිරුද්ධව වන අතර, ඒ වෙත තොටුපළ සේවාවක් ක්‍රියාත්මක වේ. සුරිනාම් සහ ගයනාව අතර පාලමක් තවමත් සැලසුම් කරමින් පවතී. මේජර් හෙන්ක් ෆර්නැන්ඩස් ගුවන්තොටුපළ, නැතහොත් නියුව් නිකරි ගුවන්තොටුපළ ලෙසද හැඳින්වේ, නගරය අසල පිහිටා ඇත.
+
+
+[si] 758
+ක්‍රිස්තු වර්ෂ 758 (DCCLVIII) යනු ජූලියානු දින දසුන ප්‍රකාර, ඉරිදා දිනයකින් ඇරඹෙන සාමාන්‍ය අවුරුද්දක් (බැඳිය විසින් මුළු දින දසුන දක්වනු ඇත) විය. මෙම වසර සඳහා 758 යන නාමය භාවිත වීම ඇරඹුනේ මුල් මධ්‍යතන යුගයේදී, වසර නම් කිරීම සඳහා යුරෝපයේ ප්‍රචලිත භාවයට පත් ක්‍රමය ලෙසින් ක්‍රිස්තු වර්ෂ දින දසුන් යුගය ඇරඹීම හා සමගය.
+
+
+[si] පුරාවිද්‍යාත්මක ආචාර ධර්ම
+පුරාවිද්‍යාත්මක ආචාර ධර්ම යනු අතීත වස්තුන් අධ්‍යයනය කිරීමේදි මතුවන ගැටළුය. වෙනත් විෂය ක්ෂේත්‍රවල මෙන්ම පුරා විද්‍යාඥයාද පර්යේෂණ කිරීමේදී ඉහළ ප්‍රමිතියක් පවත්වා ගත යුතු අතර බුද්ධිමය දේපළ නීති, සෞඛ්‍ය හා රක්ෂණ ක්‍රියාමාර්ග හා වෙනත් නීතිමය බැඳිම් අනුගමනය කළ යුතුය. පුරාවිද්‍යා ආයතන තම සමාජිකයන් පුරාවස්තු ආරක්ෂාව හා කලමනාකරණය කිරීමට මනුෂ්‍ය ශරීරාංග වලට ගෞරවනීයව සැලකීමට වැනි කටයුතු සඳහා මෙහෙය විය යුතුය. මෙම ආචාර ධර්ම වලට ‍එකඟ නොවන්නන්ට දඬුවම් පැමිණවීමට හැකියාව ඇත. නුතන පුරාවිද්‍යාත්මක ගවේෂණ වලදී මුහුණදීමට සිදුවන පොදු ගැටළුවක් වන්නේ කැණිම් වලදී හමුවන ඇබෝරිජිනල් කණ්ඩායම් වලට අයත් මුතුන් මිත්තන් හො දැනට ලෝකයේ සිටින සුළු ජාතියකට අයත් ආදිතමයන්ගේ අවශේෂ ගොඩගැනීමේදී ඒවාට සලකන ආකාරය වේ. දේශීය පුද්ගලයන්ට ඉතා වැදගත් පුරාවිද්‍යාත්මක වටිනාකමින් යුත් ස්ථාන කැණිමෙන් ලබාගන්නා පුරා වස්තුන් කෞතුකාගාර වල තැන්පත් කිරිමේදි හා විකිණිමේදී ගෞරවනීය ක්‍රම අනුගමනය කිරීම පිළිබඳව බටහිර ජාතීන්ගේ අවධානය යොමු වෙමින් පවති. ඇමරිකා එක්සත් ජනපදයේ NAGPRA නීති මාලාව මෙයට නිදසුනකි. මෙය ඓතිහාසික සොහොන් බිම් වලට පමණක් නොව පළමු ලෝක යුද්ධ සමයේ සොහොන් බිම් සංවර්ධන කාර්යයන් සඳහා යොදාගැනිණි. එහි පැවතුන ශරීර අවශේෂ ගොඩගෙන ඉවත් කිරීමේදී එම සොහොන් බිම් වල වැළලුනු අයගේ ඥාතින් විසින් ඒ සියල්ල දකින ලදී. ජ්‍යාතන්තර පුරාවස්තු වෙළෙඳාම පිළිබඳව...
+
+
+[si] හිඟුරුකඩුව නැණසල
+2007 අවුරුද්දේ ආරම්භ කරන ලද නැණසලකි. මොනරාගල දිස්ත්‍රික්කයේ බඩල්කුබුර ප්‍රාදේශිය ලේකම් කොට්ඨාසයට අයත් හිඟුරුකඩුව ගම් පියසේ පිහිටා තිබේ. සිසුන්ගේ පරිගණක මෙන්ම ඉංග්‍රීසි දැනුම වර්ධනය කිරිමට අදාල සේවා මුදල් අයකර ලබාදීම අප‍ගේ ප්‍රධාන පරමාර්ථයයි.අපගේ නැණසලේ පරිගණක 12 ක් තිබේ. එහි ළමුන් 150 ක් සිටි.
+
+
+[si] 8080 ඉන්ටෙල්
+8080 ඉන්ටෙල් යනු, ප්‍රධාන වළල්ලට අයත් ක්ෂුද්‍ර ග්‍රහයෙකි. 1987 වසරෙහි නොවැම්බර් 17 දිනදී එය සොයාගන්නා ලද්දේ කොසෝලා කොමියුනයේ පිහිටි CERGA විසිනි. එය නම් කරන ලද්දේ, ජනප්‍රිය ඉන්ටෙල් 8080 ක්ෂුද්‍ර සකසනය අනුව යමිනි.
+
+
+[en] Antonio Abertondo
+Antonio Abertondo (August 1, 1918 – July 6, 1978) was an Argentine long-distance swimmer. He was the first person to complete a two way swim of the English Channel. He completed the swim on 21 September 1961 in 43 hours 10 minutes, with just a 4-minute rest in France. He also swam the English Channel on three other occasions, in 1950, 1951 and 1954.
+
+
+[en] Leiocephalus endomychus
+Leiocephalus endomychus, commonly known as the Hinche curlytail or central Haitian curlytail, is a species of lizard in the family Leiocephalidae (curly-tailed lizard). It is native to Haiti, although fossils are known from Barbuda and Antigua.
+
+
+[en] 7 Mallory Street
+7 Mallory Street, formerly Comix Home Base and Green House and currently simply known as M7, is a block of ten tenement houses located at 1–11, Mallory Street and 6–12 Burrows Street, Wan Chai, Hong Kong. Its former name derives from the green colour painted on the external walls of the building. It is one of the few remaining tong-lau of the balcony type in Hong Kong. Because of its historic significance, the houses are listed as Grade II historic buildings.
+
+
+[en] List of rivers of Kerala
+There are 44 major rivers in Kerala, all but three originating in the Western Ghats, with 41 flowing westward and three eastward. The rivers of Kerala are small, in terms of length, breadth and water discharge. The rivers flow faster, owing to the hilly terrain and as the short distance between the Western Ghats and the sea. All the rivers are entirely monsoon-fed and half of them shrink into rivulets or dry up completely during summer but the major rivers flow perennial and plays an important role in the landscape of Kerala.
+
+
+[en] Richard Dales
+Sir Richard Nigel Dales, KCVO, CMG (born 1942) is a retired British diplomat. After attending Chigwell School and St Catharine's College, Cambridge, Dales entered the Foreign and Commonwealth Office (FCO) in 1964 and was appointed to HM Diplomatic Service in 1972. He was First Secretary at the United Kingdom's Embassy in Bulgaria from 1977 to 1981, then Counsellor at the Embassy in Denmark from 1982 to 1986, when he became Deputy High Commissioner in Zimbabwe. He returned to the FCO in 1989 as Head of the Southern Africa Department, serving until 1991. From 1992 to 1995, he was High Commissioner to Zimbabwe; then, after three years as an Assistant Under-Secretary at the FCO, he served as the United Kingdom's Ambassador to Norway from 1998 to 2002. Dales was appointed a Companion of the Order of St Michael and St George in the 1993 New Year Honours, and a Knight Commander of the Royal Victorian Order in May 2001, during Elizabeth II's state visit to Norway.
+
+
+[en] Brenhinoedd y Saeson
+Brenhinoedd y Saeson (also Brenhinedd y Saesson) is the medieval title of a Middle Welsh annalistic chronicle. The name means 'the kings of the English'. It is known from two medieval manuscripts: London, British Library, Cotton MS Cleopatra B V, written at Valle Crucis Abbey around 1330. It was copied by the same scribe who wrote the continuation of Brut y Tywysogion in Aberystwyth, National Library of Wales, Peniarth 20. The chronicle is incomplete and finishes in 1198. Aberystwyth, National Library of Wales, MS. 7006D (Llyfr Du Basing, 'The Black Book of Basingwerk'), written in or soon after 1461 (where the chronicle ends). The principal scribe was the poet Gutun Owain, who died c. 1500, and whose datable manuscript output lies between 1456 and 1497. Brenhinoedd y Saeson is closely related to the chronicle known as Brut y Tywysogion, known in two version named after the manuscripts Peniarth 20 and Oxford, Jesus College 111 (The Red Book of Hergest). Brenhinoedd y Saeson's main source is the Latin chronicle related to Annales Cambriae from which the two versions of Brut y Tywysogion derive. But it also includes material drawn from English sources. These include a version of the...
+
+
+[en] San Jose Redevelopment Agency
+The San Jose Redevelopment Agency (SJRA, officially the Redevelopment Agency for the City of San José) was a redevelopment agency in the government of San Jose, California. It was created in 1956 and grew into the second-largest tax increment financing agency in the state. The agency's 21 development project areas covered about 16% of the city's area and accounted for a third of the jobs in the city. It led the redevelopment of Downtown San Jose. It also cofounded the US Market Access Center and San Jose BioCenter as joint ventures with San Jose State University. During the 1990s and 2000s, the tightened real estate market impaired the agency's efforts to relocate businesses that were in the way of development projects such as San Jose City Hall. The agency was dissolved along with the state's other redevelopment agencies on February 1, 2012. In its place, the Successor Agency to the San José Redevelopment Agency (SARA) managed the wind-down of the agency's affairs.
+
+
+[en] Royal Observatory, Greenwich
+The Royal Observatory, Greenwich (ROG; known as the Old Royal Observatory from 1957 to 1998, when the working Royal Greenwich Observatory, RGO, temporarily moved south from Greenwich to Herstmonceux) is an observatory situated on a hill in Greenwich Park in south east London, overlooking the River Thames to the north. It played a major role in the history of astronomy and navigation, and because the Prime Meridian passed through it, it gave its name to Greenwich Mean Time, the precursor to today's Coordinated Universal Time (UTC). The ROG has the IAU observatory code of 000, the first in the list. ROG, the National Maritime Museum, the Queen's House and the clipper ship Cutty Sark are collectively designated Royal Museums Greenwich. The observatory was commissioned in 1675 by King Charles II, with the foundation stone being laid on 10 August. The old hilltop site of Greenwich Castle was chosen by Sir Christopher Wren, a former Savilian Professor of Astronomy; as Greenwich Park was a royal estate, no new land needed to be bought. At that time the King also created the position of Astronomer Royal, to serve as the director of the observatory and to "apply himself with the most exact care...
