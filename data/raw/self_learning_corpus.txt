@@ -2506,3 +2506,67 @@ The San Jose Redevelopment Agency (SJRA, officially the Redevelopment Agency for
 
 [en] Royal Observatory, Greenwich
 The Royal Observatory, Greenwich (ROG; known as the Old Royal Observatory from 1957 to 1998, when the working Royal Greenwich Observatory, RGO, temporarily moved south from Greenwich to Herstmonceux) is an observatory situated on a hill in Greenwich Park in south east London, overlooking the River Thames to the north. It played a major role in the history of astronomy and navigation, and because the Prime Meridian passed through it, it gave its name to Greenwich Mean Time, the precursor to today's Coordinated Universal Time (UTC). The ROG has the IAU observatory code of 000, the first in the list. ROG, the National Maritime Museum, the Queen's House and the clipper ship Cutty Sark are collectively designated Royal Museums Greenwich. The observatory was commissioned in 1675 by King Charles II, with the foundation stone being laid on 10 August. The old hilltop site of Greenwich Castle was chosen by Sir Christopher Wren, a former Savilian Professor of Astronomy; as Greenwich Park was a royal estate, no new land needed to be bought. At that time the King also created the position of Astronomer Royal, to serve as the director of the observatory and to "apply himself with the most exact care...
+
+
+[si] සිට්-අප්
+සිට්-අප් යනු උදරීය මාංශ පේශි ශක්තිමත් කිරීමට, තද කිරීමට සහ තානය කිරීමට උදර විඳදරාගැනීමේ පුහුණු අභ්‍යාසයකි. එය රැලි වැටීමකට සමාන වේ (එය ගුද මාර්ගයේ උදරය ඉලක්ක කර ගනිමින් බාහිර හා අභ්‍යන්තර ආනතිය ද ක්‍රියා කරයි), නමුත් වාඩි වී සිටින අයට සම්පූර්ණ චලිත පරාසයක් ඇති අතර අමතර මාංශ පේශි තත්ත්‍ව කරයි.
+
+
+[si] ජ්‍යෝතිෂ්ශාස්ත්‍රය
+ඉන්දියවේ සහ ශ්‍රී ලංකාවේ සාම්ප්‍රදායික තාරකාශාස්ත්‍රය ජ්‍යෝතිෂ්ශාස්ත්‍රය හෙවත් ජ්‍යෝතිෂය නමිවේ. ග්‍රහ අපල සඳහා පැරණි නිවැරදිම වත්පිළිවෙත්. අපල යනුවෙන් ජ්‍යොතිෂ විෂයේදී හඳුන්වනු ලබන වචනයේ සැබවින්ම අර්ථය අපගේ පෙර කුසල අකුසල අනුව අපට පල විපාක දෙන කාලය යන්නයි.බුදු දහමේදී ද අපගේ කර්ම පඩිසන් දෙන විවිධ අවස්ථා විවිධ විධි දක්වා ඇත.ජෝතිෂ විෂය මෙය පෙන්වා දෙන තවත් විෂයක් පමණි.අපල සඳහා වත් පිළිවෙත් කිරීම තුළින් සිදුවන්නේ මානසිකවත් ක්‍රියාවන් අනුවත් අප කරන ලද ක්‍රියාවෙහි ප්‍රතිඵලයක් අපිට ප්‍රතිඵල වශයෙන් ලබා දී කර්මය යහපත් අන්දමින් වෙනසකට ලක් කිරීමය.(කතෘ මාගේ මාගේද වසර ගණනාවක අත්දැකීම කරන ලද සෑම වත්පිළිවෙතකම අංශුමාත්‍රයක් හෝ සුබ පල ලබාදෙන බව යන්නයි) මෙම වත් පිළිවෙත් පොදුවේ කිරීම ගැටලුවක් නොමැති වුවද තම ජම්මපත්‍රයට අනුව තම පවුලේ ජෝතිර්වේදියාගෙන් කරුණු විමසා ඉටුකිරීම වඩා වැදගත් වෙයි. ග්‍රහයා අනුවද ග්‍රහයා තමාට බලපාන සුබ අසුතාද අනුවද විශේෂයෙන් අසුභඵල ගෙන දෙන ක්‍රම අනුවද ග්‍රහයෙන් මාරක දශා නියෝජනය කිරීම අසුභ ස්ථාන නියෝජනය කිරීම 22 දෙර්කානාධිපති. 64 වන නවාංශකාධිපති අනුව මෙම පිළිවෙත් කිරීම වඩා උචිත වේ. රවිගේ අපල සඳහා. රතු නෙලුම් පූජා කිරීම, ඉඹුල් ගසට ජලය දැමීම,දුප්පත් අයට ,සීල ව්‍යාපාර සඳහා පරිප්පු ව්‍යාංජන තිරිඟුවලින් සාදන ලද කෑම දන්දීම,මෝර පිරිත සජ්ඣායනා කිරීම,සූර්ය මණ්ඩල යන්ත්‍රය පැළඳීම,මරණය...
+
+
+[si] තාරකාවේදය-අගහරුගේ ජල විද්‍යාව
+අගහරුගේ පහත් වායුගෝලීය පීඩනය නිසා එහි පෘෂ්ඨය මත ද්‍රව ජලය තිබිය නොහැක. නමුත් එහි ධ්‍රැව ප්‍රධාන වශයෙන් සෑදී ඇත්තේ අයිස් වැස්ම වලින් බැවින් ඝන තත්ත්වයේ ඇති ජලයෙන් නම් කිසිම හිගයක් නැත. අගහරුගේ දක්ෂිණ ධ්‍රැවයේ ඇති අයිස් තොප්පිය දියවී ගියහොත් එහි මුළු ග්‍රහ පෘෂ්ඨයම මීටර 11 ක් ගැඹුරට ජලයෙන් යට වී යනු අති බව 2007 මාර්තු මාසයේ දී නාසා ආයතනය විසින් නිවේදනය කරන ලදි. අගහරුගේ ඝනකම් සයිටොස්පියරයට යටතින් ජලය විශාල ප්‍රමාණයක් සිර වී ඇති බව විශ්වාස කෙරේ. ගිනි කදු පිපිරිමක් වැනි යමකින් එම ද්‍රව ජලය නිදහස් වීමට ඉඩ ඇත. අගහරුගේ ඉතිහාසයේ දී මෙලෙස ද්‍රව ජලය නිදහස් වන්නට ඇති බවට මතයක් පල වී තිබේ. මෑතක දී අගහරු විශ්ව ගවේෂක යානාව මගින් ගනු ලැබූ ඡායාරූප වලින් අගහරු පෘෂ්ඨය මත ද්‍රව ජලයේ ඉතිහාසය පිළිබද විස්තර වඩා හොඳින් ඉදිරිපත් කරයි. විශාල ගංගා මාර්ග සහ ඒවා ආශ්‍රිත අතු බෙදුනු ශාඛා ජල මාර්ග තිබුණු බවට සාක්ෂි හමුවුවත් ඒවායේ ආරම්භය සනිටුහන් කරන කුඩා ජල මාර්ග පිළිබද සාක්ෂි තවමත් හමු වී නැත. දීර්ඝ කාලයක් තිස්සේ පැවති කාගුණික විපර්යාස හේතුවෙන් පැරණි ගංගා නිම්න වල ලක්ෂණ යටපත් වී ගොස් ඇති බවට යෝජනා ඉදිරිපත් වී ඇත. අගහරු විශ්ව ගවේෂකයා වැනි අභ්‍යාවකාශ යානා මගින් කරන ලද අධි විභේදනය නිරීක්ෂණ වලින් ආවාට හා ආගාධ බිත්ති වල ඇති ලක්ෂණ සිය ගණනක් සනාථ කොට තිබේ. අගහරු පෘෂ්ඨය මත කලක් ද්‍රව ජලය පැවති බවට තවත් සාක්ෂියක්වන...
+
+
+[si] ඉන්දියාවේ අගමැති
+නිල වශයෙන් භාරත ජනරජය නම්වන ඉන්දියාවේ ආණ්ඩුවේ ප්‍රධානි තනතුර අගමැති වේ. තනතුර හොබවන්නා ආණ්ඩුවේ ප්‍රධානි තනතුරට අමතරව නිල බලයෙන් පහත තනතුරුද දරණු ලැබේ. ඉන්දියාවේ ජනාධිපතිගේ උපදේශක ඉන්දියා අමාත්‍යවරුන්ගේ එක්සත් කවුන්සිලයේ නායක පාර්ලිමේන්තු බහුතරය සහිත කණ්ඩායමේ නායක
+
+
+[si] 557
+ක්‍රිස්තු වර්ෂ 557 (DLVII) යනු ජූලියානු දින දසුන ප්‍රකාර, සඳුදා දිනයකින් ඇරඹෙන සාමාන්‍ය අවුරුද්දක් (බැඳිය විසින් මුළු දින දසුන දක්වනු ඇත) විය. මෙම වසර සඳහා 557 යන නාමය භාවිත වීම ඇරඹුනේ මුල් මධ්‍යතන යුගයේදී, වසර නම් කිරීම සඳහා යුරෝපයේ ප්‍රචලිත භාවයට පත් ක්‍රමය ලෙසින් ක්‍රිස්තු වර්ෂ දින දසුන් යුගය ඇරඹීම හා සමගය.
+
+
+[si] ද කිං ඇන්ඩ් අයි (රූපවාහිනී කතාමාලාව)
+ද කිං ඇන්ඩ් අයි (කොරියානු: 왕과 나; හන්ජා: 王과 나; ප්‍රරෝ: වංග්වා නා) යනුවෙන් හැඳින්වෙන්නේ 2007 අගෝස්තු 27 දින සිට 2008 අප්‍රේල් 1 දක්වා SBS නාළිකාව ඔස්සේ විකාශය කරන ලද දකුණු කොරියානු ඓතිහාසික රූපවාහිනී කතාමාලාවකි. මෙම කතාමාලාව සඳුදා සහ අඟහරුවාදා 21:55ට විකාශය කරනු ලැබීය. මෙහි ප්‍රධාන චරිත නිරූපණය කරන්නේ ඕ මන්-සොක්, කු හ්යේ-සුන් සහ ගෝ ජූ-වොන් යන නළු නිළි පිරිස විසිනි. සමස්තයක් ලෙස ගත් විට සාර්ථක රූපවාහිනී කතාමාලාවක් වූ මෙය 20%ක උච්ච ප්‍රේක්ෂක ප්‍රතිශත ඇගයුමක් හිමි කරගැනීමට සමත් විය.
+
+
+[si] කම්කරු දිනය
+කම්කරු දිනය යනු කම්කරුවන්ගේ මස්තකප්‍රාප්තීන් සැමරීම සඳහා වන වාර්ෂික නිවාඩු දිනයකි. කම්කරු දිනයෙහි සම්භවය පවතින්නේ වෘත්තිය සංගම් ව්‍යාපාරය වෙත වන අතර, විශේෂිත වශයෙන්, පැය අටක වැඩ කිරීමද, පැය අටක විශ්‍රාන්තියද සහ, පැය අටක විවේකයද අධිවාචනය කළ, පැය-අටක දිනය ව්‍යාපාරය වෙත පවතියි. බොහෝ රටවල, කම්කරු දිනය, මැයි 1 දිනදී සැමරෙන, ජාත්‍යන්තර කම්කරු දිනය හා සමගින්, තුල්‍යාර්ථ හෝ බැඳී හෝ පවතියි. අනෙකුත් රටවලදී, කම්කරු දිනය සැමරෙන්නේ වෙනස් දිනයන්හිදී වන අතර, බොහෝ විට එය සිදුවන්නේ එම රටෙහි කම්කරු ව්‍යාපාරයට වැදගත් වන දිනයකදීය. කැනඩාවේ සහ එක්සත් ජනපදයෙහි, කම්කරු දිනය පැවැත්වෙන්නේ සැප්තැම්බර මස පළමුවන සඳුදා දිනයෙහිදී වන අතර, රටෙහි බොහෝ පෙදෙස් වල ගිම්හාන නිවාඩු කාලයේ නිල අවසන ලෙසින් සැලකෙන්නේ, රජයේ පාසැල් වල සහ විශ්වවිද්‍යාල වල සිසුන් එම සතියේ හෝ ඊට පසු සතියේ හෝ පාසැල් වල අධ්‍යයනය සඳහා පැමිණෙන බැවිනි. (පාර්ලිමේන්තුව වුවද සාමාන්‍යයෙන් නව සැසියක් අරඹන්නේ, නිවාඩුව කෙළවර වූ විගස වන අතර, සභා වාරය අවසන්ව තිබූ අවස්ථාව පමණක් එසේ නොවේ.)
+
+
+[si] 546
+ක්‍රිස්තු වර්ෂ 546 (DXLVI) යනු ජූලියානු දින දසුන ප්‍රකාර, සඳුදා දිනයකින් ඇරඹෙන සාමාන්‍ය අවුරුද්දක් (බැඳිය විසින් මුළු දින දසුන දක්වනු ඇත) විය. මෙම වසර සඳහා 546 යන නාමය භාවිත වීම ඇරඹුනේ මුල් මධ්‍යතන යුගයේදී, වසර නම් කිරීම සඳහා යුරෝපයේ ප්‍රචලිත භාවයට පත් ක්‍රමය ලෙසින් ක්‍රිස්තු වර්ෂ දින දසුන් යුගය ඇරඹීම හා සමගය.
+
+
+[en] Sunnmøre District Court
+Sunnmøre District Court (Norwegian: Sunnmøre tingrett) is a district court in Møre og Romsdal county, Norway. The court is based at two different courthouses in Ålesund and Volda. The court existed for hundreds of years until 2021, but it was re-established in 2025. Cases from this court can be appealed to Frostating Court of Appeal. The court serves the Sunnmøre region of the county which includes cases from 14 municipalities. The courthouse in Volda accepts cases from the municipalities of Herøy, Sande, Vanylven, Volda, and Ørsta. The courthouse in Ålesund accepts cases from the municipalities of Fjord, Giske, Haram, Hareid, Stranda, Sula, Sykkylven, Ulstein, and Ålesund. The court is led by a chief judge (sorenskriver) and several other judges. The court is a court of first instance. Its judicial duties are mainly to settle criminal cases and to resolve civil litigation as well as bankruptcy. The administration and registration tasks of the court include death registration, issuing certain certificates, performing duties of a notary public, and officiating civil wedding ceremonies. Cases from this court are heard by a combination of professional judges and lay judges.
+
+
+[en] Will Creedle
+Will Creedle (born April 16, 1973, in Rochester, Minnesota) is an American Software Accessibility Engineer and advocate for extending the Americans with Disabilities Act of 1990 to all title III websites. He is known for suggesting that conformance is crucial to good design because it brings context to content and accurately re-prioritizes the visual to reflect the content as opposed to the site serving the visuals. He has advocated that the time is now for companies to commit to web compliance, ahead of the DOJ regulations coming, as the DOJ has provided what their compliance standards will be for TITLE III companies: WCAG 2.0 Level AA of the Web Content Accessibility Guidelines. Creedle spent 7 years working in Manhattan at R/GA, where he conceived the idea of the world's first tweeting e-cigarette as well as worked on several Clio, AD&D and Cannes Cyber Lion winning projects.
+
+
+[en] Pannaipuram
+Pannaipuram is a town panchayat in Uthamapalayam taluk, Theni district in the Indian state of Tamil Nadu. Spread across an area of 15.37 km2 (5.93 sq mi), the town panchayat is divided into 15 wards. It had a population of 9,323 as per the 2011 census. It is the hometown of music composer Ilaiyaraja.
+
+
+[en] Bahman-nameh
+The Bahman-nameh (Persian: بهمن‌نامه) is a Persian epic poem of around 9500 lines, which describes the adventures of Kay Bahman, the son of Esfandiyār. The earliest attestation of this work is in the book Mojmal al-tawarikh, which gives the author as Iranshan ibn Abi'-Khayr (Iranshah). The poem was likely written and revised between 1092–1093 and 1107–1108. It consist of a prelude and four chapters and was inspired by the constant warfare during the reign of Mahmud I as its patron. The earliest surviving manuscript of the work dates to 1397–1398 and is preserved in the British Museum.
+
+
+[en] Koji Kishio
+Kohji Kishio (岸尾 光二, Kishio Kōji; born April, 1951) is a Japanese scientist. He retired from the University of Tokyo in March 2017 and is now Emeritus Professor of UT. His major research fields are Solid State Chemistry, Materials Science and Superconducting Materials Engineering. He is a Fellow of the Japan Society of Applied Physics.
+
+
+[en] Gempenach
+Gempenach (former French name: Champagny; Arpitan: Champagni [tsɑ̃paˈɲi] ) is a former municipality in the district of See in the canton of Fribourg in Switzerland. On 1 January 2022 the former municipalities of Galmiz, Gempenach and Clavaleyres (Canton of Bern) merged into the municipality of Murten.
+
+
+[en] Simone Buitendijk
+Simone Elisabeth Buitendijk is a Dutch academic and Deputy Vice-Chancellor and Provost of the University of Salford, England. Until 31 December 2023 she was the vice-chancellor of the University of Leeds. Her research considers women's health and innovations in education.
+
+
+[en] Steven Johnson (racing driver)
+Steven Johnson (born 6 September 1974) is an Australian racing driver. He is the son of former racer and now team-owner Dick Johnson. He competed full-time for Dick Johnson Racing from 2000–2012. Johnson is married and has two children. Johnson's best season result was in 2001, where he led the championship for two rounds and took two round wins, including the Canberra round win, where he recorded victory from pole position in the first race, before finishing the rest of the races in the top five. Near season's end, he dropped to fifth, still his best ever effort. Then came a period he would rather forget, finishing the 2002 and 2003 seasons well outside the top ten. He improved to tenth in the 2004 season. He was looking for a top-five in 2005, but had a poor Bathurst 1000 to place him outside the top-ten. In 2007, Johnson recorded his best Bathurst 1000 result with a podium finish in third after leading late in the drama-charged closing laps as intermittent rain swept across the Mountain in an entertaining scrap with Craig Lowndes, James Courtney and Greg Murphy. In early 2013, it was announced that Steven Johnson would step down from competing in the V8 Supercars championship and...
