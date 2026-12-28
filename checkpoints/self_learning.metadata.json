@@ -1,7 +1,7 @@
 {
   "format": "safetensors",
   "model_type": "CausalTransformerLanguageModel",
-  "vocab_size": 730,
+  "vocab_size": 734,
   "vocabulary": [
     "\n",
     " ",
@@ -732,7 +732,11 @@
     "奇",
     "贞",
     "陆",
-    "﻿"
+    "﻿",
+    "井",
+    "川",
+    "打",
+    "駅"
   ],
   "unknown_token": "�",
   "embedding_dim": 64,
@@ -740,15 +744,15 @@
   "layers": 2,
   "dropout": 0.1,
   "context_length": 64,
-  "best_validation_loss": 1.9427070921021905,
-  "best_epoch": 3,
+  "best_validation_loss": 1.9562147997709318,
+  "best_epoch": 2,
   "training": {
     "seed": 42,
-    "steps": 153063,
+    "steps": 104638,
     "epochs_requested": 3,
     "corpus": "/home/runner/work/sinhala-english-llm-from-scratch/sinhala-english-llm-from-scratch/data/raw/self_learning_corpus.txt",
-    "train_tokens": 408226,
-    "validation_tokens": 45359,
+    "train_tokens": 418616,
+    "validation_tokens": 46513,
     "optimizer": "AdamW",
     "scheduler": "ReduceLROnPlateau",
     "gradient_clip_norm": 1.0,
