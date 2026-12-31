@@ -1,7 +1,7 @@
 {
   "result": "promoted",
-  "baseline_validation_loss": 19.84803788831537,
-  "candidate_validation_loss": 1.999902856003913,
-  "vocabulary_size": 750,
+  "baseline_validation_loss": 29.129306191378653,
+  "candidate_validation_loss": 1.9785622390999786,
+  "vocabulary_size": 763,
   "corpus": "/home/runner/work/sinhala-english-llm-from-scratch/sinhala-english-llm-from-scratch/data/raw/self_learning_corpus.txt"
 }
